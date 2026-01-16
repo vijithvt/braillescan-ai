@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+gTTS
+opencv-python
+numpy
+pillow
+pybase64
